@@ -61,7 +61,7 @@ Dự án bao gồm 2 thành phần chính:
 
 1.  **Truy cập thư mục ứng dụng:**
     ```bash
-    cd web_app_1771020358
+    cd web_app_1771020591
     ```
 
 2.  **Cài đặt thư viện Flutter:**
