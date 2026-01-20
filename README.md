@@ -1,7 +1,7 @@
 # BÀI KIỂM TRA HỌC PHẦN: LẬP TRÌNH MOBILE
 ## ĐỀ SỐ: 05 - XÂY DỰNG WEB API
 
-**Mã sinh viên:** 1771020358
+**Mã sinh viên:** 1771020591
 **Dự án:** Ứng dụng xem thực đơn và đặt món nhà hàng
 
 ---
@@ -38,7 +38,7 @@ Dự án bao gồm 2 thành phần chính:
     *   Thông tin mặc định:
         *   User: `root`
         *   Password: `leanhson123`
-        *   Database Name: `db_exam_1771020358`
+        *   Database Name: `db_exam_1771020591`
     *   *Lưu ý: Bạn có thể chỉnh sửa file `.env` để khớp với mật khẩu MySQL trên máy của bạn.*
 
 4.  **Khởi tạo Database & Dữ liệu mẫu (Bắt buộc):**
